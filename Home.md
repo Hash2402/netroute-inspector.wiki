@@ -35,7 +35,7 @@ NetRoute Inspector is a powerful network traffic analysis tool that provides rea
 
 1. **Clone the Repository**
 ```bash
-git clone https://github.com/Harsh2402/netroute-inspector.git
+git clone https://github.com/Hash2402/netroute-inspector.git
 cd netroute-inspector
 ```
 
