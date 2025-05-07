@@ -14,7 +14,7 @@
 
 NetRoute Inspector is a powerful network traffic analysis tool that provides real-time monitoring, traffic generation, and detailed reporting capabilities. It's designed for network administrators and developers who need to simulate and analyze network traffic patterns.
 
-![Dashboard Overview](../screenshots/dashboard.png)
+![Dashboard Overview](https://github.com/Hash2402/netroute-inspector/raw/main/screenshots/dashboard.png)
 *Main dashboard interface showing real-time traffic monitoring and controls*
 
 ### Key Benefits
@@ -67,10 +67,10 @@ Open your browser and navigate to `http://localhost:5000`
 - Configurable packet sizes and rates
 - Real-time traffic control
 
-![Traffic Configuration](../screenshots/traffic_start.png)
+![Traffic Configuration](https://github.com/Hash2402/netroute-inspector/raw/main/screenshots/traffic_start.png)
 *Initial traffic configuration interface*
 
-![Active Traffic](../screenshots/new traffic_start.png)
+![Active Traffic](https://github.com/Hash2402/netroute-inspector/raw/main/screenshots/new%20traffic_start.png)
 *Active traffic monitoring with real-time updates*
 
 ### Monitoring
@@ -79,7 +79,7 @@ Open your browser and navigate to `http://localhost:5000`
 - Bandwidth utilization
 - Packet analysis
 
-![Traffic History](../screenshots/History.png)
+![Traffic History](https://github.com/Hash2402/netroute-inspector/raw/main/screenshots/History.png)
 *Traffic history and protocol analysis*
 
 ### Reporting
@@ -88,7 +88,7 @@ Open your browser and navigate to `http://localhost:5000`
 - Historical data analysis
 - Export capabilities
 
-![Report Generation](../screenshots/report.png)
+![Report Generation](https://github.com/Hash2402/netroute-inspector/raw/main/screenshots/report.png)
 *Sample traffic report generation*
 
 ## API Documentation
@@ -107,7 +107,7 @@ Content-Type: application/json
 }
 ```
 
-![Console Log](../screenshots/traffic_start_console_log.png)
+![Console Log](https://github.com/Hash2402/netroute-inspector/raw/main/screenshots/traffic_start_console_log.png)
 *Console output showing traffic initialization*
 
 #### Stop Traffic
@@ -209,4 +209,4 @@ npm test
 
 ---
 
-For more information or support, please open an issue on GitHub or contact the maintainers at [https://github.com/Harsh2402/netroute-inspector](https://github.com/Harsh2402/netroute-inspector). 
+For more information or support, please open an issue on GitHub or contact the maintainers at [https://github.com/Hash2402/netroute-inspector](https://github.com/Hash2402/netroute-inspector).
